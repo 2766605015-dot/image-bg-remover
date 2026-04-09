@@ -1,0 +1,9 @@
+name = "image-bg-remover"
+main = "functions/api/remove.js"
+compatibility_date = "2024-01-01"
+
+[site]
+bucket = "./public"
+
+[env.production]
+name = "image-bg-remover"

@@ -1,0 +1,20 @@
+{
+  "name": "image-bg-remover",
+  "version": "1.0.0",
+  "description": "一键移除图片背景 - Online Image Background Remover",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "wrangler deploy --dry-run"
+  },
+  "keywords": [
+    "background-remover",
+    "image-processing",
+    "cloudflare-workers"
+  ],
+  "author": "2766605015-dot",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
